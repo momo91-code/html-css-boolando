@@ -1,0 +1,210 @@
+*{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: orange;
+    position:fixed;
+    top:0%;
+    left:0%;
+    width:100%;
+    z-index:100;
+}
+
+.contents{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin:0 auto;
+    padding:5px;
+    align-items: center;
+}
+
+.sex{
+    color:white;
+}
+
+.logo{
+   
+}
+
+.logo img{
+    width: 230px;
+}
+
+.symbols{
+    color:white;
+}
+
+.main-content{
+    display:flex;
+    max-width: 1000px;
+    margin-left: 265px;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+.card{
+    width: calc(100% /3);
+    padding:10px;
+}
+
+.card-top{
+    position:relative;
+}
+
+.card-image1, .card-image2, .card-image3, .card-image4, .card-image5, .card-image6{
+ width: 100%;
+ z-index:1;
+}
+
+.card-image1b{
+    display:none;
+}
+
+.card-top:hover .card-image1{
+    display:none;
+}
+
+.card-top:hover .card-image1b{
+    display:inline-block;
+    width: 100%;
+}
+
+.card-image2b{
+    display:none;
+}
+
+.card-top:hover .card-image2{
+    display:none;
+}
+
+.card-top:hover .card-image2b{
+    display:inline-block;
+    width: 100%;
+}
+
+.card-image3b{
+    display:none;
+}
+
+.card-top:hover .card-image3{
+    display:none;
+}
+
+.card-top:hover .card-image3b{
+    display:inline-block;
+    width: 100%;
+}
+
+.card-image4b{
+    display:none;
+}
+
+.card-top:hover .card-image4{
+    display:none;
+}
+
+.card-top:hover .card-image4b{
+    display:inline-block;
+    width: 100%;
+}
+
+.card-image5b{
+    display:none;
+}
+
+.card-top:hover .card-image5{
+    display:none;
+}
+
+.card-top:hover .card-image5b{
+    display:inline-block;
+    width: 100%;
+}
+
+.card-image6b{
+    display:none;
+}
+
+.card-top:hover .card-image6{
+    display:none;
+}
+
+.card-top:hover .card-image6b{
+    display:inline-block;
+    width: 100%;
+}
+
+
+.sales{
+    background-color: red;
+    padding:6px;
+    color:white;
+    position:absolute;
+    bottom:50px;
+    left:5px;
+}
+
+.sustainability{
+    background-color: green;
+    padding:6px;
+    color:white;
+    position:absolute;
+    bottom:50px;
+    left:55px;
+}
+
+.sustainability1{
+    background-color: green;
+    padding:6px;
+    color:white;
+    position:absolute;
+    bottom:50px;
+    left:5px;
+}
+
+.heart{
+    padding:10px;
+    position:absolute;
+    top:7px;
+    right: 1px;
+    background-color: white;
+}
+
+.heart:hover{
+    color:red;
+    cursor:pointer;
+    transform: scale(1.2);
+}
+
+
+.price{
+    color:red;
+}
+
+.old-price{
+    text-decoration:line-through;
+}
+
+.footer{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: black;
+    height: 70px;
+}
+
+
+.info, .social{
+    display:flex;
+    flex-direction: column;
+    padding:10px;
+    line-height: 25px;
+}
+
+.informations, .informations2, .social-networks, .social-networks-icons{
+    color:white;
+}
